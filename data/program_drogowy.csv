@@ -1,0 +1,7 @@
+period,as_of,metric,relation,value,unit,source_id,definition
+2024–2029,2024-08-14,planowana liczba zadań,gt,120,zadania,15,założenie wieloletnie
+2024–2029,2024-08-14,planowana długość,gt,60,km,15,założenie wieloletnie
+2024–2029,2024-08-14,szacowane nakłady,gt,320000000,PLN,15,założenie wieloletnie
+2024–2025,2025-12-17,ulice objęte programem,eq,25,ulice,16,podsumowanie łączne bez podziału na lata
+2024–2025,2025-12-17,długość objęta programem,gt,12,km,16,podsumowanie łączne bez podziału na lata
+2026,2026-12-12,długość objęta programem,gt,12,km,17,źródło wtórne; obejmuje także zadania w toku

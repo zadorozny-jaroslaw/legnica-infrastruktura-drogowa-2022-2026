@@ -1,0 +1,5 @@
+year,public_roads_km,municipal_roads_km,municipal_hard_km,municipal_improved_km,municipal_hard_area_thousand_m2,cycle_roads_km,lights_count,stormwater_km,registered_residents,traffic_calmed_km,source_id
+2022,278.0,201.6,149.57,142.0,911.0,43.4,5350,87.3,89868,,10
+2023,275.6,199.3,150.3,146.0,913.2,47.0,5720,85.3,88721,,11
+2024,276.6,200.3,151.2,146.9,920.2,48.8,5720,86.3,88173,2.9898,12
+2025,278.0,200.1,151.5,147.2,1033.2,57.9,6017,88.9,87793,2.7,13

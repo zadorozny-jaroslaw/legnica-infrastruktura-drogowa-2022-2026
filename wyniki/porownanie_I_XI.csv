@@ -1,0 +1,3 @@
+source_id,year,period_end,repair_plan_pln,repair_execution_pln,public_repair_execution_pln,investment_execution_pln,all_road_chapters_execution_pln,repair_nonexp_pln,investment_nonexp_pln,repair_and_investment_pln,other_execution_pln,repair_execution_pct
+5,2025,2025-11-30,12716393.95,2846377.40,2589656.47,50522637.53,69488696.55,,,53369014.93,16119681.62,22.38352642417153174151230192
+7,2026,2026-11-30,33781160.09,9641795.91,9558331.16,42709515.22,68198249.30,,,52351311.13,15846938.17,28.54193249820983279322305831
